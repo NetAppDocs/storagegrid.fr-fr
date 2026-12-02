@@ -56,3 +56,6 @@ NOTE: La clé privée du client doit être au format crypté OpenSSL ou au forma
 
 
 
+
+
+NOTE: Après avoir enregistré un point de terminaison webhook, StorageGRID envoie le message de test suivant pour vérifier que le point de terminaison est accessible `{"testMessage":"StorageGRID Test Message"}`. Vous pouvez ignorer ces messages de test.

@@ -53,7 +53,7 @@ La sélection de *Test Connection* permet à StorageGRID de valider l'existence 
 
 Vous pouvez utiliser le message *dernière erreur* sur la page des détails du noeud final pour déterminer ce qui est à l'origine de l'erreur. Certaines erreurs peuvent vous obliger à modifier le noeud final pour résoudre le problème. Par exemple, une erreur CloudMirroring peut se produire si StorageGRID ne parvient pas à accéder au compartiment S3 de destination, car il ne dispose pas des autorisations d'accès correctes ou si la clé d'accès a expiré. Le message est "les informations d'identification du noeud final ou l'accès à la destination doivent être mis à jour" et les détails sont "AccessDenied" ou "InvalidAccessKeyId".
 
-Si vous devez modifier le noeud final pour résoudre une erreur, la sélection de *Test et enregistrer les modifications* fait que StorageGRID valide le noeud final mis à jour et confirme qu'il peut être atteint avec les informations d'identification actuelles. La connexion au noeud final est validée à partir d'un nœud sur chaque site.
+Si vous devez modifier le point de terminaison pour résoudre une erreur, la sélection de *Tester et enregistrer les modifications* permet à StorageGRID de valider le point de terminaison mis à jour et de confirmer qu'il est accessible avec les informations d'identification actuelles. La connexion au point de terminaison est validée depuis un nœud sur chaque site. De plus, après avoir enregistré le point de terminaison webhook, StorageGRID envoie le message de test suivant pour vérifier que le point de terminaison est accessible : `{"testMessage":"StorageGRID Test Message"}`. Vous pouvez ignorer ces messages de test.
 
 .Étapes
 . Sélectionnez l'extrémité.

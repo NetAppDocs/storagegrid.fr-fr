@@ -449,9 +449,13 @@ La phrase secrète permettant de décrypter la clé privée du client.  Si la cl
 ** Un message de réussite s'affiche si le noeud final peut être atteint à l'aide des informations d'identification spécifiées. La connexion au noeud final est validée à partir d'un nœud sur chaque site.
 ** Un message d'erreur s'affiche si la validation du noeud final échoue. Si vous devez modifier le noeud final pour corriger l'erreur, sélectionnez *Retour aux détails du noeud final* et mettez à jour les informations. Sélectionnez ensuite *Test et Créer un noeud final*.
 +
+[NOTE]
+====
+*** La création du terminal échoue si les services de plate-forme ne sont pas activés pour votre compte de locataire. Veuillez contacter votre administrateur StorageGRID.
+*** Après avoir enregistré un point de terminaison webhook, StorageGRID envoie le message de test suivant pour vérifier que le point de terminaison est accessible `{"testMessage":"StorageGRID Test Message"}`. Vous pouvez ignorer ces messages de test.
 
-NOTE: La création du terminal échoue si les services de plate-forme ne sont pas activés pour votre compte de locataire. Veuillez contacter votre administrateur StorageGRID.
 
+====
 
 
 
