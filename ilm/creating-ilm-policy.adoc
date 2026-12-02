@@ -257,7 +257,7 @@ Vous pouvez également activer une seule stratégie à partir de la page *ILM* >
 --
 .Activez plusieurs règles
 --
-Pour activer plusieurs stratégies, vous devez créer des balises de stratégie et attribuer une stratégie à chaque balise.  Vous pouvez créer un maximum de 10 balises de stratégie pour votre grille.
+Pour activer plusieurs stratégies, vous devez créer des étiquettes de stratégie et attribuer une stratégie à chaque étiquette. Vous pouvez créer un maximum de 40 étiquettes de stratégie pour votre grille.
 
 
 TIP: Lorsque plusieurs balises de stratégie sont utilisées, si les locataires réaffectent fréquemment les balises de stratégie aux buckets, les performances de la grille peuvent être affectées.  Si vous avez des locataires non approuvés, envisagez d’utiliser uniquement la balise de stratégie par défaut.

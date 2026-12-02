@@ -63,7 +63,7 @@ Par exemple, vous pouvez avoir trois étiquettes nommées Gold, Silver et Bronze
 
 
 
-NOTE: Tu peuxlink:../ilm/creating-ilm-policy.html#activate-ilm-policy["créer un maximum de 10 balises de stratégie"] pour votre grille.
+NOTE: Vous pouvez link:../ilm/creating-ilm-policy.html#activate-ilm-policy["créez un maximum de 40 balises de stratégie"] pour votre grille.
 
 Balise de règle ILM par défaut:: Une balise de règle ILM par défaut est automatiquement créée lors de l'installation de StorageGRID. Chaque grille doit avoir une règle active affectée à la balise par défaut. La règle par défaut s'applique à tous les compartiments S3 non balisés.
 
